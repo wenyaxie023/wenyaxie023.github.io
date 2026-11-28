@@ -42,7 +42,7 @@ I work on data and evaluation for LLM agents. Agents will only be everywhere onc
 
 <div class="intern-callout">
   <span class="intern-dot" aria-hidden="true"></span>
-  <p><strong>Open to research internships</strong> starting as early as January 2027 · flexible on length (6 to 12 months)</p>
+  <p><strong>I’m looking for a research internship</strong> starting as early as January 2027, for 6 to 12 months.</p>
   <a class="intern-callout-link" href="mailto:{{ site.data.socials.email }}">Email me →</a>
 </div>
 
